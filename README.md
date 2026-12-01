@@ -25,9 +25,10 @@ Node 22 or later, standard library only, no install. The program is deterministi
 - `main.ts` — reads the snapshot, scores the board, writes `board.json`, `data.js`, the dashboard and the screenshots, then the dossier.
 - `lib/model.ts` — the radar-2 model: size curve + shrunk category multiples + growth + maturity, blind-tested at run time, farm economics with FARM / THIN / SKIP verdicts.
 - `dashboard/` — the static page (board, detail view per protocol, live-token view, method). No framework, no network.
-- `screenshots/` — board, detail view, filtered view.
+- `screenshots/` — board, detail view, filtered view, method view (blind-test table).
+- `test/model.test.ts` — gate bounds, coverage, determinism and blind-test checks. Run: `node --test test/model.test.ts` (10 tests).
 - `vendor/makefun-board.ts` — make.fun's dossier library, vendored from the kit.
 
 ---
 
-Entered on [make.fun](https://make.fun/?ref=quiet-stork-13&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards
+Entered on [make.fun](https://make.fun/?ref=eqkgefdh&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards

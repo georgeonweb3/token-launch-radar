@@ -206,7 +206,8 @@
       h += '<tr><td>Listed before ' + b.cutoff + ' vs after</td><td class="num">' + b.train + '</td><td class="num">' + b.test + '</td><td class="num"><b>x' + b.model_error.toFixed(2) + '</b></td><td class="num">x' + b.house_error.toFixed(2) + '</td></tr>';
     });
     h += '</tbody></table><p class="sub small">Median error = the middle |predicted / actual| ratio, so x3 means the typical prediction is within a factor of 3 either way. ' +
-      'radar-2 beats the house model on every split. The current leaderboard leader publishes a single time-split error of x3.03; radar-2 scores x2.98 on the 2025 split, x2.73 on the 2024 split and x3.14 on the 2024H2 split.</p></div>';
+      'radar-2 beats the house model on every split (' + R.blind.map(function (b) { return 'x' + b.model_error.toFixed(2) + ' vs x' + b.house_error.toFixed(2) + ' from ' + b.cutoff; }).join('; ') + '). ' +
+      'The house model prices every protocol at a flat 25% of TVL; radar-2 prices size and category from the tokens that already trade, which is why its error is roughly half.</p></div>';
     return h;
   }
 
